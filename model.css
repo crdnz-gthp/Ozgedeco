@@ -454,3 +454,33 @@ html[data-theme="dark"] .app-card {
     grid-template-columns: 1fr;
   }
 }
+@media (max-width: 955px) {
+  .demo-info {
+    top: 88px;
+    right: 12px;
+    width: auto;
+    max-height: calc(100vh - 110px);
+    padding: 8px;
+    overflow-y: auto;
+    font-size: 0.9rem;
+  }
+
+  .demo-info h2 {
+    font-size: 1.15rem;
+    margin-bottom: 12px;
+  }
+
+  .demo-info .feature-list li {
+    margin-bottom: 8px;
+    line-height: 1.35;
+  }
+
+  .demo-actions {
+    position: relative;
+    z-index: 1001;
+  }
+
+  .demo-info {
+    z-index: 1000;
+  }
+}
