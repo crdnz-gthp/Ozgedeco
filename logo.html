@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="tr" data-lang="tr">
+<head>
+  <meta charset="UTF-8">
+
+  <script>
+    (function () {
+      const savedTheme = localStorage.getItem('theme') || 'light';
+      document.documentElement.setAttribute('data-theme', savedTheme);
+    })();
+  </script>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ekurun | ÖzgeDeCo</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="shortcut icon" href="assets/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="model.css">
+</head>
+
+<body>
+
+  <header class="demo-bar">
+<div class="demo-title">
+  <strong data-i18n="logo-title">Ek Ürünler</strong>
+  <span data-i18n="logo-subtitle">Logolar </span>
+</div>
+    <nav class="demo-actions">
+      <a
+        href="index.html#hizmetler"
+        title="Modellere Dön"
+        data-i18n="model-back"
+      >
+        ← Modeller
+      </a>
+    </nav>
+  </header>
+
+  <aside id="demo-info" class="demo-info" hidden>
+    <h2 data-i18n="model-info-title">Bu örnekte bulunanlar</h2>
+    <ul class="feature-list">
+      <li data-i18n="show-f18">✔ Logo çeşitleri ve örnekleri</li>
+    </ul>
+  </aside>
+
+  <main class="demo-site">
+
+    <section class="demo-preview">
+<h1 class="sample-title" data-i18n="logo-sample-title">
+  Logo Örnekleri
+</h1>
+    
+        <img
+            src="assets/samples/KurumsalLogo.png"
+            alt="Kurumsal Logo örnekleri"
+        >
+        <img
+            src="assets/samples/ModerLogos.png"
+            alt="L-Modern Logo örnekleri"
+        >
+        <img
+            src="assets/samples/SanatLogo.png"
+            alt="Sanatsal Logo örnekleri"
+        >
+        <img
+            src="assets/samples/SmmLogolar.png"
+            alt="Smm Logo örnekleri"
+        >
+    
+    </section>
+    <section class="next-page">     
+<a
+  href="index.html"
+  class="next-page-button"
+  data-i18n="model-home"
+>
+  Anasayfaya Dön →
+</a>
+<a
+  href="uygulama.html"
+  class="next-page-button"
+  data-i18n="model-app-page"
+>
+  Uygulama Listesine Git →
+</a>
+      
+    </section>
+
+  </main>
+
+  <script src="script.js" defer></script>
+  <script src="model.js" defer></script>
+
+</body>
+</html>

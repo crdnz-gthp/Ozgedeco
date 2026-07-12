@@ -1,0 +1,38 @@
+ozge/
+├─ index.html
+├─ show.html
+├─ meet.html
+├─ mgaleri.html
+├─ launch.html
+├─ lportfoy.html
+├─ lbasvuru.html
+├─ logo.html
+├─ uygulama.html
+├─ thanks.html
+│
+├─ style.css
+├─ model.css
+├─ script.js
+├─ model.js
+│
+├─ assets/
+│  ├─ favicon.ico
+│  ├─ logos/
+│  │  └─ ozgeLogo2.png
+│  └─ samples/
+│     ├─ show.png
+│     ├─ meet.png
+│     ├─ mgaleri.png
+│     ├─ Launch.png
+│     ├─ LPortfoy.png
+│     ├─ LRandevu.png
+│     ├─ KurumsalLogo.png
+│     ├─ ModerLogos.png
+│     ├─ SanatLogo.png
+│     └─ SmmLogolar.png
+│
+└─ .vscode/   (isteğe bağlı, yayınlanmaz)
+
+ 
+
+

@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="tr" data-lang="tr">
+<head>
+  <meta charset="UTF-8">
+
+  <script>
+    (function () {
+      const savedTheme = localStorage.getItem('theme') || 'light';
+      document.documentElement.setAttribute('data-theme', savedTheme);
+    })();
+  </script>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>M— Meet | ÖzgeDeCo</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="shortcut icon" href="assets/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="model.css">
+</head>
+
+<body>
+
+  <header class="demo-bar">
+    <div class="demo-title">
+      <strong >M — Meet</strong>
+      <span data-i18n="meet-subtitle"></span>
+    </div>
+
+    <nav class="demo-actions">
+<button type="button" id="demo-info-button" data-i18n="model-features">
+  Özellikler
+</button>
+
+<a
+  href="index.html#form3-genel"
+  data-choice="M — Meet • Veteriner Hizmetleri"
+  class="demo-select"
+  data-i18n="model-select"
+>
+  Böyle Olabilir
+</a>
+
+      <a href="index.html#hizmetler" title="Modellere Dön" data-i18n="model-back">
+          ← Modeller
+      </a>
+<p class="demo-note" data-i18n="meet-note">
+  Bu örnek, M — Meet seviyesini göstermek amacıyla hazırlanmıştır. Tasarım, renkler, görseller ve içerik işletmenize göre tamamen yeniden düzenlenebilir.
+</p>
+    </nav>
+  </header>
+
+  <aside id="demo-info" class="demo-info" hidden>
+<h2 data-i18n="model-info-title">Bu örnekte bulunanlar</h2>
+      <ul class="feature-list">
+          <li data-i18n="show-f15">✔ Çok sayfalı tanıtım sitesi</li>
+          <li data-i18n="show-f2">✔ Mobil uyumlu tasarım</li>
+          <li data-i18n="show-f3">✔ İşletmeye özel renk ve görseller</li>
+          <li data-i18n="show-f4">✔ Hizmet tanıtım alanları</li>
+          <li data-i18n="show-f5">✔ İletişim bilgileri ve harita bağlantısı</li>
+          <li data-i18n="show-f6">✔ Galeri Bölümü</li>
+          <li data-i18n="show-f7">✔ Sık Sorulan Sorular</li>
+          <li class="future-feature">
+          <li class="future-feature">
+            <span data-i18n="show-f8">
+              Başvuru / İletişim Formu
+            </span>
+            <span class="future-tag">+L</span>
+          </li>
+
+          <li class="future-feature">
+            <span data-i18n="show-f9">
+              Müşteriye Özel Bilgi Alanı
+            </span>
+            <span class="future-tag">+L</span>
+          </li>
+      </ul>
+  </aside>
+
+  <main class="demo-site">
+
+    <section class="demo-preview">
+      <h1 class="sample-title">
+        MINO VETERİNER KLİNİĞİ
+      </h1>
+    
+        <img
+            src="assets/samples/meet.png"
+            alt="Mino Veteriner Kliniği sitesi örneği"
+        >
+    
+    </section>
+    <section class="next-page">
+    
+<h2 data-i18n="meet-next-title">Galeri ve Pratik Bilgiler</h2>
+
+<p data-i18n="meet-next-text">
+  Kliniğimizi daha yakından tanıyın. Galerimizi inceleyebilir ve evcil dostlarınız için hazırladığımız kısa bilgilere göz atabilirsiniz.
+</p>
+
+<a href="mgaleri.html" class="next-page-button" data-i18n="meet-gallery">
+  Galeriyi Gör →
+</a>
+      
+    </section>
+
+  </main>
+
+  <script src="script.js" defer></script>
+  <script src="model.js" defer></script>
+
+</body>
+</html>

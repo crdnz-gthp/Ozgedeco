@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="tr" data-lang="tr">
+<head>
+  <meta charset="UTF-8">
+
+  <script>
+    (function () {
+      const savedTheme = localStorage.getItem('theme') || 'light';
+      document.documentElement.setAttribute('data-theme', savedTheme);
+    })();
+  </script>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>L— Launch | ÖzgeDeCo</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="shortcut icon" href="assets/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="model.css">
+</head>
+
+<body>
+
+  <header class="demo-bar">
+    <div class="demo-title">
+      <strong>L — Launch</strong>
+      <span data-i18n="launch-subtitle">
+        L — İşlevsel Tanıtım Sitesi • Gayrimenkul
+      </span>
+    </div>
+
+    <nav class="demo-actions">
+      <button type="button" id="demo-info-button" data-i18n="model-features">Özellikler</button>
+
+      <a
+        href="index.html#form3-genel"
+        data-choice="L — Launch • Gayrimenkul Hizmetleri "
+        class="demo-select"
+        data-i18n="model-select"
+      >
+        Böyle Olabilir
+      </a>
+
+      <a href="index.html#hizmetler" title="Modellere Dön" data-i18n="model-back">
+          ← Modeller
+      </a>
+      <p class="demo-note" data-i18n="launch-note">
+        Bu örnek, <strong>L-Launch</strong> seviyesini göstermek amacıyla hazırlanmıştır.
+        Tasarım, renkler, görseller ve içerik işletmenize göre tamamen yeniden düzenlenebilir.
+      </p>
+    </nav>
+  </header>
+
+  <aside id="demo-info" class="demo-info" hidden data-i18n="model-info-title">
+    <h2>Bu örnekte bulunanlar</h2>
+      <ul class="feature-list">
+        <li data-i18n="show-f15">✔ Çok sayfalı tanıtım sitesi</li>
+        <li data-i18n="show-f2">✔ Mobil uyumlu tasarım</li>
+        <li data-i18n="show-f3">✔ İşletmeye özel renk ve görseller</li>
+        <li data-i18n="show-f4">✔ Hizmet tanıtım alanları</li>
+        <li data-i18n="show-f5">✔ İletişim bilgileri ve harita bağlantısı</li>
+        <li data-i18n="show-f16">✔ Portföy Bölümü</li>
+        <li data-i18n="show-f17">✔ Başvuru ve Randevu Sayfası</li>
+      </ul>
+  </aside>
+
+  <main class="demo-site">
+
+    <section class="demo-preview">
+      <h1 class="sample-title">
+        NOVA GAYRİMENKUL
+      </h1>
+    
+        <img
+            src="assets/samples/Launch.png"
+            alt="Launch Gayrimenkul sitesi örneği"
+        >
+    
+    </section>
+    <section class="next-page">
+    
+        <h2 data-i18n="launch-next-title">
+          Portföy ve Başvuru
+        </h2>
+    
+        <p data-i18n="launch-next-text">
+            Portföyümüzü inceleyebilir, başvuru sayfasından görüşme talebinizi iletebilirsiniz.
+        </p>
+      
+        <a href="lportfoy.html"
+           class="next-page-button"
+           data-i18n="launch-portfolio">
+            Portföyü Gör →
+        </a>
+        <a href="lbasvuru.html"
+           class="next-page-button"
+           data-i18n="launch-application">
+            Başvuru Sayfasını Gör →
+        </a>     
+    </section>
+
+  </main>
+
+  <script src="script.js" defer></script>
+  <script src="model.js" defer></script>
+
+</body>
+</html>

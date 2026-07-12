@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="tr" data-lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <script>
+    (function () {
+      const savedTheme = localStorage.getItem('theme') || 'light';
+      document.documentElement.setAttribute('data-theme', savedTheme);
+    })();
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sade ve işlevsel web siteleri hazırlıyor, mevcut web sitelerini yeniliyor ve yayına hazırlıyoruz.">  <title>ÖzgeDeCo - Web Site & Dijital Çözümler</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="shortcut icon" href="assets/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="button-container">
+    <button id="language-toggle">EN / TR</button>
+    <button id="dark-mode-toggle">🌙</button>
+  </div>
+
+  <!-- HERO -->
+  <header id="hero">
+    <img src="assets/logos/ozgeLogo2.png"  alt="ÖzgeDeCo Logosu" id="hero-logo">
+
+    <h2 id="hero-slogan" data-i18n="hero-slogan">Özge'den Özenle.</h2>
+
+    <div id="hero-meta">
+      <span><span id="date-value">—</span></span>
+    </div>
+
+    <p id="brand-desc" data-i18n="brand-desc">İşinizi dijital dünyada etkili hale getiren sade web siteleri kuruyoruz.</p>
+    <p data-i18n="brand-text">İhtiyacınıza uygun modeli seçin, gerisini birlikte planlayalım.</p>
+    <br>
+    <a href="#hizmetler" class="mini-link" data-i18n="mini-link">
+        Modeller
+    </a>  _ 
+    <a href="#form3-genel" class="mini-link" data-i18n="mini-link1">
+        Başvuru 
+    </a>  _  
+    <a href="#calisma" class="mini-link" data-i18n="mini-link3">
+        Nasıl Çalışıyoruz?
+    </a>  _
+    <a href="#hakkimizda" class="mini-link" data-i18n="mini-link2">
+      Hakkımızda
+    </a>
+  </header>
+
+  <main>
+    <!-- MODELLER BÖLÜMÜ -->
+    <section id="anlatalim"> 
+      <h2 id="hizmetler" data-i18n="anlatalim-title">Modeller</h2>
+      <nav class="anlatalim-nav">
+        <a id="srv-web-link" href="show.html" class="anlatalim-link" data-urun="srv-web">
+          <span data-i18n="srv-web">S-Show</span> ·
+          <span class="cta" data-i18n="srv-detail">Bir Göz At</span>
+          <br>
+          <small data-i18n="srv-web-desc">Sade Tanıtım Sitesi...</small>
+        </a>
+        <a id="srv-seo-link" href="meet.html" class="anlatalim-link" data-urun="srv-seo">
+          <span data-i18n="srv-seo">M — Meet</span> ·
+          <span class="cta" data-i18n="srv-detail">Bir Göz At</span>
+          <br>
+          <small data-i18n="srv-seo-desc">Etkileşimli Tanıtım Sitesi</small>
+        </a>
+        <a id="srv-cro-link" href="launch.html" class="anlatalim-link" data-urun="srv-cro">
+          <span data-i18n="srv-cro">L — Launch</span> ·
+          <span class="cta" data-i18n="srv-detail">Bir Göz At</span>
+          <br>
+          <small data-i18n="srv-cro-desc">İşlevsel Tanıtım Sitesi</small>
+        </a>
+        
+        <div class="extra-products">
+          <h3 data-i18n="extra-products-title">Ek Ürünler</h3>
+          <p data-i18n="srv-expl">
+            Web sitenizi tamamlayacak logo tasarımı ve faydalı uygulama önerileri.
+          </p>
+        
+          <a id="srv-cro-linklogo" href="logo.html" class="anlatalim-link">
+            <span data-i18n="srv-ekl">Logolar</span> ·
+            <span class="cta" data-i18n="srv-detail">Bir Göz At</span>
+          </a>
+        
+          <a id="srv-cro-linkapp" href="uygulama.html" class="anlatalim-link">
+            <span data-i18n="srv-eka">Uygulama Listesi</span> ·
+            <span class="cta" data-i18n="srv-detail">Bir Göz At</span>
+          </a>
+        </div>
+      </nav>
+    </section>
+
+    <!-- FORM 3 – APPLİCATİON -->
+    <section id="basit-iletisim">
+      <h2 data-i18n="contact-title">Başvuru</h2>
+      <p data-i18n="contact-description">Kısaca projenizi anlatın, size uygun modeli birlikte belirleyelim.</p>
+
+      <form 
+        id="form3-genel" 
+        name="form3-genel" 
+        method="POST" 
+        action="/thanks.html"
+        data-netlify="true"
+        netlify-honeypot="bot-field"> 
+        <input type="hidden" name="form-name" value="form3-genel">
+        <input type="hidden" name="bot-field" >
+        <label for="ad" data-i18n="label-name">Ad Soyad</label>
+        <input type="text" id="ad" name="ad" required autocomplete="name" maxlength="80">
+
+        <label for="email" data-i18n="label-email">E-posta</label>
+        <input type="email" id="email" name="email" required autocomplete="email" pattern="[^@\s]+@[^@\s]+\.[^@\s]+">
+        <label for="email-confirm" data-i18n="label-email-confirm">E-posta (tekrar)</label>
+        <input type="email" id="email-confirm" name="email-confirm" required autocomplete="off" pattern="[^@\s]+@[^@\s]+\.[^@\s]+">
+
+        <label for="mesaj" data-i18n="label-message">Mesaj</label>
+        <textarea id="mesaj" name="mesaj" required maxlength="500" minlength="10" data-i18n-placeholder="message-placeholder"></textarea>
+        <p class="form-error" hidden aria-live="assertive" tabindex="-1"></p>
+        <button type="submit" data-i18n="btn-submit">Gönder</button>
+
+      </form>
+    </section>
+    <!-- NASIL ÇALIŞIYORUZ -->
+    <section > 
+      <h2 id='calisma' data-i18n="about-contact-title">Nasıl Çalışıyoruz?</h2>
+      <p data-i18n="about-contact-p1">
+        Bize ulaşmak için e-posta atmak zorunda değilsiniz. Formlardan birini doldurmanız yeterlidir.
+      </p>
+      <ul>
+        <li data-i18n="about-contact-li1">Talebinizi alıyoruz.</li>
+        <li data-i18n="about-contact-li2">İhtiyacınızı netleştiriyoruz.</li>
+        <li data-i18n="about-contact-li3">İlk taslağı hazırlıyoruz.</li>
+        <li data-i18n="about-contact-li4">Onayınızı alıyoruz.</li>
+        <li data-i18n="about-contact-li5">Yayınlıyoruz.</li>
+      </ul>
+      <p data-i18n="about-contact-p2">
+        <strong>Siz anlatırsınız, biz size uygun yolu çizeriz.</strong>
+      </p>
+  <!-- BİZ KİMİZ -->
+      <h2 id="hakkimizda" data-i18n="about-title">Biz kimiz?</h2>
+      <p data-i18n="about-p1">
+        ÖzgeDeCo, dijital dünyada kendini sade ve doğru şekilde ifade etmek isteyenler için web sitesi hazırlama ve yenileme hizmetleri verir.
+      </p>
+      <p data-i18n="about-p2">
+        Amacımız, karmaşık süreçler yerine, ihtiyaca göre şekillenen ve işe yarayan çözümler sunmaktır.
+      </p>
+      <p data-i18n="about-p3">İşi önce anlamaya, sonra tasarlamaya inanırız.</p>
+<!-- NELER YAPIYORUZ -->
+      <h2 data-i18n="about-services-title">Neler yapıyoruz?</h2>
+      <ul>
+        <li data-i18n="about-srv-web">Web sitesi</li>
+        <li data-i18n="about-srv-seo">Landing page</li>
+        <li data-i18n="about-srv-cro">Site Yenileme</li>
+        <li data-i18n="about-srv-support">Yayına Hazırlama</li>
+      </ul>
+      <p data-i18n="about-services-p">
+        Her iş ayrı ele alınır. Hazır paketler yerine, gerçekten neye ihtiyacınız olduğu karşılıklı olarak belirlenir.
+      </p>
+    
+
+    </section>
+
+    <a id="sticky-apply" href="#form3-genel" data-i18n="sticky-apply">Başvuru Yap</a>
+  </main>
+
+  <!-- FOOTER -->
+  <footer id="footer">
+    <div id="footer-favicon">
+      <p data-i18n="footer-text"></p>
+      <img src="assets/favicon.ico" alt="crdnzIcon" style="border-radius: 50%;" >
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+
+</body>
+</html>
+

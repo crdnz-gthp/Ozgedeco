@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="tr" data-lang="tr">
+<head>
+  <meta charset="UTF-8">
+
+  <script>
+    (function () {
+      const savedTheme = localStorage.getItem('theme') || 'light';
+      document.documentElement.setAttribute('data-theme', savedTheme);
+    })();
+  </script>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>
+    <span data-i18n="lappointment-subtitle">
+      L — Randevu • Başvuru
+    </span> | ÖzgeDeCo</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="shortcut icon" href="assets/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="model.css">
+</head>
+
+<body>
+
+  <header class="demo-bar">
+    <div class="demo-title">
+      <strong>L — Randevu</strong>
+      <span data-i18n="lappointment-subtitle">L — Randevu • Başvuru</span>
+    </div>
+
+    <nav class="demo-actions">
+      <button
+        type="button"
+        id="demo-info-button"
+        data-i18n="model-features">
+        Özellikler
+      </button>
+
+      <a
+        href="index.html#form3-genel"
+        data-choice="L — Launch • Gayrimenkul Randevu Sayfası"
+        class="demo-select"
+        data-i18n="model-select"
+      >
+        Böyle Olabilir
+      </a>
+
+      <a href="index.html#hizmetler" title="Modellere Dön" data-i18n="model-back">
+          ← Modeller
+      </a>
+      <p class="demo-note" data-i18n="launch-note">
+        Bu örnek, <strong>L — Launch</strong> seviyesini göstermek amacıyla hazırlanmıştır.
+        Tasarım, renkler, görseller ve içerik işletmenize göre tamamen yeniden düzenlenebilir.
+      </p>
+    </nav>
+  </header>
+
+   <aside id="demo-info" class="demo-info" hidden>
+    <h2 data-i18n="model-info-title">
+      Bu örnekte bulunanlar
+    </h2>
+      <ul class="feature-list">
+        <li data-i18n="lportfolio-f1">✔ Satış portföyü bölümü</li>
+        <li data-i18n="lportfolio-f2">✔ İlan ve detay alanları</li>
+        <li data-i18n="lportfolio-f3">✔ Öne çıkan gayrimenkuller</li>
+        <li data-i18n="show-f13">✔ Sık Sorulan Sorular</li>
+        <li data-i18n="show-f14">✔ İletişim bilgileri</li>
+        <li data-i18n="show-f8">✔ Başvuru / İletişim Formu</li>
+      </ul>
+  </aside>
+
+  <main class="demo-site">
+    <section class="demo-preview">
+      <h1 class="sample-title">
+        NOVA GAYRİMENKUL RANDEVU
+      </h1>    
+        <img
+            src="assets/samples/LRandevu.png"
+            alt="Gayrimenkul Hizmetleri Randevu"
+        >    
+    </section>
+    <section class="next-page">
+      <h2 data-i18n="lappointment-back-title">
+        Ana Sayfaya Dön
+      </h2>
+
+      <p data-i18n="lappointment-back-text">
+        Nova Gayrimenkul ana tanıtım sayfasına geri dönebilirsiniz.
+      </p>
+
+      <a
+        href="launch.html"
+        class="next-page-button"
+        data-i18n="lappointment-back-button">
+        ← Ana Sayfa
+      </a>
+      
+    </section>
+
+  </main>
+
+  <script src="script.js" defer></script>
+  <script src="model.js" defer></script>
+
+</body>
+</html>

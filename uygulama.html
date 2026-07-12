@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="tr" data-lang="tr">
+<head>
+  <meta charset="UTF-8">
+
+  <script>
+    (function () {
+      const savedTheme = localStorage.getItem('theme') || 'light';
+      document.documentElement.setAttribute('data-theme', savedTheme);
+    })();
+  </script>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Uygulamalar | ÖzgeDeCo</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="shortcut icon" href="assets/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="model.css">
+</head>
+
+<body>
+
+  <header class="demo-bar">
+    <div class="demo-title">
+      <strong data-i18n="app-title">Ek Ürünler</strong>
+      <span data-i18n="app-subtitle">Uygulamalar</span>
+    </div>
+
+    <nav class="demo-actions">
+      <a
+        href="index.html#hizmetler"
+        title="Modellere Dön"
+        data-i18n="model-back"
+      >
+        ← Modeller
+      </a>
+    </nav>
+  </header>
+
+  <main class="demo-site">
+
+    <section class="app-section">
+      <h1 class="sample-title" data-i18n="app-page-title">
+        Web sitenize eklenebilecek uygulamalar
+      </h1>
+
+      <p class="app-intro" data-i18n="app-intro">
+        İhtiyacınıza göre sitenize küçük ve kullanışlı uygulamalar eklenebilir.
+      </p>
+
+      <div class="app-grid">
+
+        <article class="app-card">
+          <h2 data-i18n="app-time-title">Tarih ve Zaman</h2>
+          <ul class="feature-list">
+            <li data-i18n="app-time-1">Tarih ve saat gösterimi</li>
+            <li data-i18n="app-time-2">Geri sayım aracı</li>
+            <li data-i18n="app-time-3">Yaş ve tarih hesaplama</li>
+            <li data-i18n="app-time-4">Çalışma saatleri göstergesi</li>
+          </ul>
+        </article>
+
+        <article class="app-card">
+          <h2 data-i18n="app-plan-title">Planlama ve Hatırlatma</h2>
+          <ul class="feature-list">
+            <li data-i18n="app-plan-1">Not ve yapılacaklar listesi</li>
+            <li data-i18n="app-plan-2">Randevu takibi</li>
+            <li data-i18n="app-plan-3">Periyodik bakım hatırlatıcısı</li>
+            <li data-i18n="app-plan-4">Özel gün ve kutlama takvimi</li>
+          </ul>
+        </article>
+
+        <article class="app-card">
+          <h2 data-i18n="app-business-title">İşletme Araçları</h2>
+          <ul class="feature-list">
+            <li data-i18n="app-business-1">Fiyat hesaplama aracı</li>
+            <li data-i18n="app-business-2">Teklif hesaplama</li>
+            <li data-i18n="app-business-3">Hizmet seçim aracı</li>
+            <li data-i18n="app-business-4">Sipariş veya başvuru özeti</li>
+          </ul>
+        </article>
+
+        <article class="app-card">
+          <h2 data-i18n="app-content-title">İçerik ve Tercihler</h2>
+          <ul class="feature-list">
+            <li data-i18n="app-content-1">Duyuru ve kampanya alanı</li>
+            <li data-i18n="app-content-2">Sık sorulan sorular filtresi</li>
+            <li data-i18n="app-content-3">Dil ve tema tercihini hatırlama</li>
+            <li data-i18n="app-content-4">Form taslağını kaydetme</li>
+          </ul>
+        </article>
+
+      </div>
+
+      <p class="app-note" data-i18n="app-note">
+        İhtiyaç duyduğunuz uygulamaları başvuru formundaki mesaj alanına yazabilirsiniz.
+      </p>
+    </section>
+
+    <section class="next-page">
+      <a
+        href="index.html"
+        class="next-page-button"
+        data-i18n="model-home"
+      >
+        Anasayfaya Dön →
+      </a>
+
+      <a
+        href="logo.html"
+        class="next-page-button"
+        data-i18n="model-logo-page"
+      >
+        Logo Sayfasına Dön →
+      </a>
+    </section>
+
+  </main>
+
+  <script src="script.js" defer></script>
+  <script src="model.js" defer></script>
+
+</body>
+</html>
